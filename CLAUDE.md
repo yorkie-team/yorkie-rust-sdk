@@ -68,6 +68,10 @@ CI runs them against the `yorkieteam/yorkie` image pinned in
 5. **Before merge**: move the finished task pair to
    `docs/tasks/archive/YYYY/MM/`.
 
+## Language
+
+Write code comments, docs, commit messages, and PRs in English.
+
 ## Commit messages
 
 - The subject starts with a verb and says what changed, in 70 characters or
